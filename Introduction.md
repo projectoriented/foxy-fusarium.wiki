@@ -1,4 +1,3 @@
-# Introduction
 ## The research group – Systemic biology
 The group, Johannesson’s lab, is brought together by an ensemble of people from different backgrounds but all converging onto one ultimate topic with unique contributions. The research group studies many topics relating to filamentous fungi but the topic I am interested in is on meiotic drive elements that are also found in filamentous ascomycetes, specifically, Neurospora and Podospora. In these sexual eukaryote model systems, meiotic drive elements called Spore killers are found, otherwise known as Spok in Podospora and Sk-1,2,3 in Neurospora. The group aims to use comparative genomics to learn more about these eukaryotes and the like, their sexual cycle, and how selfish elements can act on evolution. 
 ## Personnel & weekly activities
